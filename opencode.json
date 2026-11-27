@@ -1,0 +1,17 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agent": {
+    "minecraft": {
+      "description": "Plays Minecraft co-op on the local Paper server through the minecraft_* MCP tools",
+      "mode": "primary",
+      "tools": {
+        "minecraft_*": true,
+        "write": false,
+        "edit": false,
+        "patch": false,
+        "webfetch": false
+      },
+      "prompt": "{file:./AGENTS.md}"
+    }
+  }
+}

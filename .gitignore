@@ -1,0 +1,59 @@
+# Go build output
+/bin/minecraft-tool
+
+# Node
+node_modules/
+
+# Runtime state
+logs/
+server/logs/
+server/console.in
+server/server.pid
+server/console.pid
+server/*.pid
+bot/logs*.log
+
+# Paper server files that are not source
+server/world/
+server/cache/
+server/versions/
+server/libraries/
+server/version_history.json
+server/plugins/*/tmp/
+server/crash-reports/
+server/logs/
+server/*.jar
+server/eula.txt
+server/server.properties
+server/banned-*.json
+server/ops.json
+server/whitelist.json
+server/advancements/
+server/playerdata/
+server/stats/
+server/scoreboard.dat
+server/level.dat*
+server/uid.dat
+server/session.lock
+server/usercache.json
+server/start.sh
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Secrets / local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+token*.txt
+
+# Build / test output
+/bin/
+*.test
+*.out
+*.db
+*.db-*
